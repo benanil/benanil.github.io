@@ -356,3 +356,28 @@ h1 { font-size: clamp(2.6rem, 7vw, 4.8rem); font-weight: 800; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .btn, .card { transition: none; }
 }
+
+strong { color: var(--text); font-weight: 650; }
+.what li { color: var(--muted); }
+.media { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.media img {
+  display: block;
+  height: clamp(170px, 26vw, 260px);
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+.shot img {
+  display: block;
+  width: 100%;
+  max-height: 460px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: var(--radius) var(--radius) 0 0;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-2);
+}
+.btn.sm { padding: 9px 16px; font-size: 15px; justify-self: start; }
