@@ -1,6 +1,5 @@
 (function () {
   var root = document.documentElement;
-  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -30,7 +29,7 @@
   });
 
   var items = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window && !reduceMotion) {
+  if ("IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
@@ -134,10 +133,6 @@
   }
 
   function kick() {
-    if (reduceMotion) {
-      draw(start + 4000);
-      return;
-    }
     if (!running && visible && !document.hidden) {
       running = true;
       requestAnimationFrame(frame);
@@ -150,7 +145,5 @@
   }).observe(canvas);
 
   document.addEventListener("visibilitychange", kick);
-  window.addEventListener("resize", function () { if (reduceMotion) draw(start + 4000); });
-  themeBtn.addEventListener("click", function () { if (reduceMotion) draw(start + 4000); });
   kick();
 })();
