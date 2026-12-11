@@ -1,18 +1,8 @@
 {
- "size": 567612163,
+ "size": 113286909,
  "parts": [
   "CEngine.data.part000",
   "CEngine.data.part001",
-  "CEngine.data.part002",
-  "CEngine.data.part003",
-  "CEngine.data.part004",
-  "CEngine.data.part005",
-  "CEngine.data.part006",
-  "CEngine.data.part007",
-  "CEngine.data.part008",
-  "CEngine.data.part009",
-  "CEngine.data.part010",
-  "CEngine.data.part011",
-  "CEngine.data.part012"
+  "CEngine.data.part002"
  ]
 }
