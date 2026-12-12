@@ -1,0 +1,295 @@
+# Sound events. one key per line, 'event' starts a new definition.
+# clips: .wav/.ogg/.mp3 are baked to .qoa (48khz) next to the source on first load or when the source changes.
+# keys (defaults):
+#   bus sfx                  master sfx music ambient voice ui
+#   clip path                up to 8, a random one plays, never the same twice in a row
+#   volume 1
+#   pitch 1 1                random range
+#   distance 1 50            min (full volume) max (silent) in meters
+#   priority 128             0-255, higher keeps its mixer voice longer
+#   maxInstances 8           oldest instance gets stolen
+#   loop 0
+#   spatial 1                3D, 0 = 2D
+#   delay 0                  speed of sound delay, distant gunshots / thunder
+#   occlusion 1              geometry occlusion with muffled transmission
+#   reflections 1            steam audio reverb from the physics geometry
+#   fadeIn 0                 seconds
+#   cooldown 0               seconds between two plays of this event
+# credits: CREDITS.txt (everything here is CC0)
+
+#---------------------------------------------------------------- tools / harvesting
+
+event tool_swing
+bus sfx
+clip Assets/Audio/SwordSlash.wav
+volume 0.5
+pitch 0.9 1.15
+distance 1 25
+maxInstances 2
+occlusion 0
+
+event rock_hit
+bus sfx
+clip Assets/Audio/Kenney/impactMining_000.ogg
+clip Assets/Audio/Kenney/impactMining_001.ogg
+clip Assets/Audio/Kenney/impactMining_002.ogg
+clip Assets/Audio/Kenney/impactMining_003.ogg
+clip Assets/Audio/Kenney/impactMining_004.ogg
+volume 1
+pitch 0.85 1.05
+distance 2 60
+priority 160
+maxInstances 6
+cooldown 0.03
+
+# break = sharp stone crack + a heavy low body, then rock_debris clatters are queued from Harvest.c
+event rock_break
+bus sfx
+clip Assets/Audio/Kenney/impactMining_000.ogg
+clip Assets/Audio/Kenney/impactMining_001.ogg
+clip Assets/Audio/Kenney/impactMining_002.ogg
+clip Assets/Audio/Kenney/impactMining_003.ogg
+clip Assets/Audio/Kenney/impactMining_004.ogg
+volume 1
+pitch 0.7 0.9
+distance 3 100
+priority 200
+maxInstances 3
+
+event rock_break_body
+bus sfx
+clip Assets/Audio/Kenney/impactSoft_heavy_000.ogg
+clip Assets/Audio/Kenney/impactSoft_heavy_001.ogg
+clip Assets/Audio/Kenney/impactSoft_heavy_002.ogg
+clip Assets/Audio/Kenney/impactSoft_heavy_003.ogg
+clip Assets/Audio/Kenney/impactSoft_heavy_004.ogg
+volume 0.9
+pitch 0.5 0.65
+distance 3 100
+priority 190
+maxInstances 3
+
+event rock_debris
+bus sfx
+clip Assets/Audio/Kenney/impactMining_000.ogg
+clip Assets/Audio/Kenney/impactMining_001.ogg
+clip Assets/Audio/Kenney/impactMining_002.ogg
+clip Assets/Audio/Kenney/impactMining_003.ogg
+clip Assets/Audio/Kenney/impactMining_004.ogg
+clip Assets/Audio/Kenney/footstep_concrete_000.ogg
+clip Assets/Audio/Kenney/footstep_concrete_001.ogg
+clip Assets/Audio/Kenney/footstep_concrete_002.ogg
+volume 0.45
+pitch 0.8 1.6
+distance 2 50
+priority 120
+maxInstances 8
+
+event wood_hit
+bus sfx
+clip Assets/Audio/Kenney/impactWood_heavy_000.ogg
+clip Assets/Audio/Kenney/impactWood_heavy_001.ogg
+clip Assets/Audio/Kenney/impactWood_heavy_002.ogg
+clip Assets/Audio/Kenney/impactWood_heavy_003.ogg
+clip Assets/Audio/Kenney/impactWood_heavy_004.ogg
+clip Assets/Audio/Kenney/chop.ogg
+volume 0.9
+pitch 0.9 1.1
+distance 2 60
+priority 160
+maxInstances 4
+
+# felling = a creak and a crack when the trunk gives, a heavy thud when it lands
+event tree_crack
+bus sfx
+clip Assets/Audio/timber-tree-falling-1.wav
+clip Assets/Audio/TreeFall.mp3
+volume 1
+pitch 0.55 0.7
+distance 3 80
+priority 190
+maxInstances 3
+
+event tree_fall
+bus sfx
+clip Assets/Audio/Kenney/impactSoft_heavy_000.ogg
+clip Assets/Audio/Kenney/impactSoft_heavy_001.ogg
+clip Assets/Audio/Kenney/impactSoft_heavy_002.ogg
+clip Assets/Audio/Kenney/impactSoft_heavy_003.ogg
+clip Assets/Audio/Kenney/impactSoft_heavy_004.ogg
+volume 1
+pitch 0.4 0.55
+distance 4 120
+priority 200
+maxInstances 3
+
+# tree cutting, placeholders made of the files above until real recordings replace the clips
+event axe_chop_tree
+bus sfx
+clip Assets/Audio/Kenney/impactWood_heavy_000.ogg
+clip Assets/Audio/Kenney/impactWood_heavy_001.ogg
+clip Assets/Audio/Kenney/impactWood_heavy_002.ogg
+clip Assets/Audio/Kenney/chop.ogg
+volume 0.9
+pitch 0.85 1.0
+distance 2 60
+priority 160
+maxInstances 4
+
+event tree_snap
+bus sfx
+clip Assets/Audio/Kenney/impactWood_heavy_004.ogg
+volume 1
+pitch 0.6 0.75
+distance 3 90
+priority 190
+maxInstances 3
+
+event tree_creak
+bus sfx
+clip Assets/Audio/timber-tree-falling-1.wav
+clip Assets/Audio/TreeFall.mp3
+volume 1
+pitch 0.55 0.7
+distance 3 80
+priority 185
+maxInstances 3
+
+event tree_thud
+bus sfx
+clip Assets/Audio/Kenney/impactSoft_heavy_000.ogg
+clip Assets/Audio/Kenney/impactSoft_heavy_001.ogg
+clip Assets/Audio/Kenney/impactSoft_heavy_002.ogg
+volume 1
+pitch 0.35 0.5
+distance 4 120
+priority 200
+maxInstances 3
+
+event leaves_rustle
+bus sfx
+clip Assets/Audio/Kenney/footstep_grass_000.ogg
+clip Assets/Audio/Kenney/footstep_grass_001.ogg
+clip Assets/Audio/Kenney/footstep_grass_002.ogg
+volume 0.8
+pitch 0.6 0.8
+distance 4 90
+priority 150
+maxInstances 4
+
+event log_hit
+bus sfx
+clip Assets/Audio/Kenney/impactWood_heavy_000.ogg
+clip Assets/Audio/Kenney/impactWood_heavy_001.ogg
+clip Assets/Audio/Kenney/impactWood_heavy_003.ogg
+volume 0.7
+pitch 0.6 0.8
+distance 3 70
+priority 140
+maxInstances 4
+
+# wrong tool on a surface: the blade bounces off with a dull metal clank, no damage.
+# placeholder until a real impactMetal / impactPlate recording replaces the clip
+event tool_clank
+bus sfx
+clip Assets/Audio/Kenney/impactSoft_heavy_000.ogg
+volume 0.75
+pitch 0.55 0.8
+distance 1 40
+priority 150
+maxInstances 3
+cooldown 0.05
+
+event dirt_hit
+bus sfx
+clip Assets/Audio/Kenney/footstep00.ogg
+clip Assets/Audio/Kenney/footstep01.ogg
+clip Assets/Audio/Kenney/footstep02.ogg
+clip Assets/Audio/Kenney/footstep03.ogg
+clip Assets/Audio/Kenney/footstep04.ogg
+volume 0.8
+pitch 0.7 0.85
+distance 1 30
+maxInstances 4
+
+#---------------------------------------------------------------- footsteps
+
+event footstep_grass
+bus sfx
+clip Assets/Audio/Kenney/footstep_grass_000.ogg
+clip Assets/Audio/Kenney/footstep_grass_001.ogg
+clip Assets/Audio/Kenney/footstep_grass_002.ogg
+clip Assets/Audio/Kenney/footstep_grass_003.ogg
+clip Assets/Audio/Kenney/footstep_grass_004.ogg
+volume 0.6
+pitch 0.92 1.08
+distance 1 25
+maxInstances 6
+occlusion 0
+
+event footstep_concrete
+bus sfx
+clip Assets/Audio/Kenney/footstep_concrete_000.ogg
+clip Assets/Audio/Kenney/footstep_concrete_001.ogg
+clip Assets/Audio/Kenney/footstep_concrete_002.ogg
+clip Assets/Audio/Kenney/footstep_concrete_003.ogg
+clip Assets/Audio/Kenney/footstep_concrete_004.ogg
+volume 0.6
+pitch 0.92 1.08
+distance 1 25
+maxInstances 6
+occlusion 0
+
+#---------------------------------------------------------------- world
+
+event campfire
+bus ambient
+clip Assets/Audio/Ambient/Fire.ogg
+loop 1
+volume 1
+distance 1 35
+priority 150
+maxInstances 16
+fadeIn 0.5
+
+event creak
+bus sfx
+clip Assets/Audio/timber-tree-falling-1.wav
+clip Assets/Audio/TreeFall.mp3
+pitch 0.8 1.1
+distance 1 30
+
+event metal_pot
+bus sfx
+clip Assets/Audio/Kenney/metalPot1.ogg
+pitch 0.9 1.1
+distance 1 40
+
+#---------------------------------------------------------------- 2D
+
+event music_forest
+bus music
+clip Assets/Audio/Music/DarkForestTheme.mp3
+loop 1
+spatial 0
+volume 0.5
+priority 255
+maxInstances 1
+fadeIn 2
+
+event amb_forest
+bus ambient
+clip Assets/Audio/Ambient/ForestAmbience.mp3
+loop 1
+spatial 0
+volume 0.5
+priority 250
+maxInstances 1
+fadeIn 2
+
+event ui_click
+bus ui
+clip Assets/Audio/button-click.wav
+volume 0.7
+spatial 0
+priority 255
