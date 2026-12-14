@@ -1,13 +1,8 @@
-6
-Assets/Meshes/Pickaxe/textures/blinn2SG_baseColor.jpeg
-0
-Assets/Meshes/Pickaxe/textures/blinn2SG_metallicRoughness.png
-2
-Assets/Meshes/Pickaxe/textures/blinn2SG_normal.png
-1
-Assets/Meshes/Pickaxe/textures/blinn1SG_baseColor.jpeg
-0
-Assets/Meshes/Pickaxe/textures/blinn1SG_metallicRoughness.png
-2
-Assets/Meshes/Pickaxe/textures/blinn1SG_normal.png
-1
+bdc 1
+images 6
+image "Assets/Meshes/Pickaxe/textures/blinn2SG_baseColor.jpeg" 0
+image "Assets/Meshes/Pickaxe/textures/blinn2SG_metallicRoughness.png" 2
+image "Assets/Meshes/Pickaxe/textures/blinn2SG_normal.png" 1
+image "Assets/Meshes/Pickaxe/textures/blinn1SG_baseColor.jpeg" 0
+image "Assets/Meshes/Pickaxe/textures/blinn1SG_metallicRoughness.png" 2
+image "Assets/Meshes/Pickaxe/textures/blinn1SG_normal.png" 1

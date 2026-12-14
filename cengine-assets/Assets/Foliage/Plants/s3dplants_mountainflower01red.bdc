@@ -1,5 +1,4 @@
-2
-Assets/Foliage/Plants/Textures/s3dplants_mountain_flower_red.png
-0
-Assets/Foliage/Plants/Textures/s3dplants_mountain_flower_red_n.png
-1
+bdc 1
+images 2
+image "Assets/Foliage/Plants/Textures/s3dplants_mountain_flower_red.png" 0
+image "Assets/Foliage/Plants/Textures/s3dplants_mountain_flower_red_n.png" 1

@@ -1,7 +1,5 @@
-3
-Assets/Meshes/Shovel/textures/Shovel_baseColor.png
-0
-Assets/Meshes/Shovel/textures/Shovel_metallicRoughness.png
-2
-Assets/Meshes/Shovel/textures/Shovel_normal.png
-1
+bdc 1
+images 3
+image "Assets/Meshes/Shovel/textures/Shovel_baseColor.png" 0
+image "Assets/Meshes/Shovel/textures/Shovel_metallicRoughness.png" 2
+image "Assets/Meshes/Shovel/textures/Shovel_normal.png" 1
