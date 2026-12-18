@@ -18,7 +18,7 @@
         // web worker
         PACKAGE_PATH = encodeURIComponent(location.pathname.substring(0, location.pathname.lastIndexOf('/')) + '/');
       }
-      var PACKAGE_NAME = 'C:/CEngine/Build/Web/Site/CEngine.stream.data';
+      var PACKAGE_NAME = 'C:/CEngine/Build/WebGame/Site/CEngine.stream.data';
       var REMOTE_PACKAGE_BASE = 'CEngine.stream.data';
       var REMOTE_PACKAGE_NAME = Module['locateFile'] ? Module['locateFile'](REMOTE_PACKAGE_BASE, '') : REMOTE_PACKAGE_BASE;
       var REMOTE_PACKAGE_SIZE = metadata['remote_package_size'];
@@ -106,9 +106,9 @@ Module['FS_createPath']("/Assets/Foliage", "Textures", true, true);
             // canOwn this data in the filesystem, it is a slice into the heap that will never change
         Module['FS_createDataFile'](name, null, data, true, true, true);
           }
-          Module['removeRunDependency']('datafile_C:/CEngine/Build/Web/Site/CEngine.stream.data');
+          Module['removeRunDependency']('datafile_C:/CEngine/Build/WebGame/Site/CEngine.stream.data');
       }
-      Module['addRunDependency']('datafile_C:/CEngine/Build/Web/Site/CEngine.stream.data');
+      Module['addRunDependency']('datafile_C:/CEngine/Build/WebGame/Site/CEngine.stream.data');
 
       if (!Module['preloadResults']) Module['preloadResults'] = {};
 
