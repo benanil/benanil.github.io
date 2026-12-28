@@ -1,0 +1,5 @@
+bdc 1
+images 3
+image "Source/Game/Assets/Meshes/Items/Held_Hoe0_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Items/Held_Hoe0_Normal.jpg" 1
+image "Source/Game/Assets/Meshes/Items/Held_Hoe0_MR.jpg" 2

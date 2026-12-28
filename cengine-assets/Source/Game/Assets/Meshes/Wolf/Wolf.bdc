@@ -1,0 +1,8 @@
+bdc 1
+images 6
+image "Source/Game/Assets/Meshes/Wolf/Wolf_Eye_BaseColor.png" 0
+image "Source/Game/Assets/Meshes/Wolf/Wolf_Mouth_BaseColor.png" 0
+image "Source/Game/Assets/Meshes/Wolf/Wolf_Skin_BaseColor.png" 0
+image "Source/Game/Assets/Meshes/Wolf/Wolf_Head_BaseColor.png" 0
+image "Source/Game/Assets/Meshes/Wolf/Wolf_Head_Normal.png" 1
+image "Source/Game/Assets/Meshes/Wolf/Wolf_Fur_BaseColor.png" 0

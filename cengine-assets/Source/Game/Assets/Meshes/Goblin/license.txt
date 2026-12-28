@@ -1,0 +1,13 @@
+Model Information:
+* title:	Goblin
+* source:	https://sketchfab.com/3d-models/goblin-be36443ae66e487aaca4f84c014bff5a
+* author:	C. Anastasiadis (https://sketchfab.com/bagatir)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Goblin" (https://sketchfab.com/3d-models/goblin-be36443ae66e487aaca4f84c014bff5a) by C. Anastasiadis (https://sketchfab.com/bagatir) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Changed for this game: fewer triangles and joints, own clip lengths, smaller textures (Scripts/creatures/import_creature.py).

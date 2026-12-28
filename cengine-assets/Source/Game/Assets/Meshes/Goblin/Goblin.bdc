@@ -1,0 +1,8 @@
+bdc 1
+images 6
+image "Source/Game/Assets/Meshes/Goblin/Goblin_Skin_BaseColor.png" 0
+image "Source/Game/Assets/Meshes/Goblin/Goblin_Skin_Normal.png" 1
+image "Source/Game/Assets/Meshes/Goblin/Goblin_Bracers_BaseColor.png" 0
+image "Source/Game/Assets/Meshes/Goblin/Goblin_Bracers_Normal.png" 1
+image "Source/Game/Assets/Meshes/Goblin/Goblin_Belt_BaseColor.png" 0
+image "Source/Game/Assets/Meshes/Goblin/Goblin_Belt_Normal.png" 1

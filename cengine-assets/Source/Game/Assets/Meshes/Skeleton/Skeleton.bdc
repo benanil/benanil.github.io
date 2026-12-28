@@ -1,0 +1,5 @@
+bdc 1
+images 3
+image "Source/Game/Assets/Meshes/Skeleton/Skeleton_BaseColor.png" 0
+image "Source/Game/Assets/Meshes/Skeleton/Skeleton_Normal.png" 1
+image "Source/Game/Assets/Meshes/Skeleton/Skeleton_MetallicRoughness.png" 2

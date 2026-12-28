@@ -1,0 +1,14 @@
+bdc 1
+images 12
+image "Source/Game/Assets/Meshes/Armour/Icons/Icon_Leather_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Armour/Icons/Icon_Leather_Normal.jpg" 1
+image "Source/Game/Assets/Meshes/Armour/Icons/Icon_Leather_MR.jpg" 2
+image "Source/Game/Assets/Meshes/Armour/Icons/Icon_BoneLeather_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Armour/Icons/Icon_BoneLeather_Normal.jpg" 1
+image "Source/Game/Assets/Meshes/Armour/Icons/Icon_BoneLeather_MR.jpg" 2
+image "Source/Game/Assets/Meshes/Armour/Icons/Icon_Bronze_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Armour/Icons/Icon_Bronze_Normal.jpg" 1
+image "Source/Game/Assets/Meshes/Armour/Icons/Icon_Bronze_MR.jpg" 2
+image "Source/Game/Assets/Meshes/Armour/Icons/Icon_Iron_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Armour/Icons/Icon_Iron_Normal.jpg" 1
+image "Source/Game/Assets/Meshes/Armour/Icons/Icon_Iron_MR.jpg" 2

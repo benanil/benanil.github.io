@@ -1,0 +1,5 @@
+bdc 1
+images 3
+image "Source/Game/Assets/Meshes/Giant/Giant_BaseColor.png" 0
+image "Source/Game/Assets/Meshes/Giant/Giant_Normal.png" 1
+image "Source/Game/Assets/Meshes/Giant/Giant_MetallicRoughness.png" 2

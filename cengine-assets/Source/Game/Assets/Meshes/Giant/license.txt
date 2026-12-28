@@ -1,0 +1,3 @@
+Giant: model and textures made for this game by Source/Game/Scripts/giant (build_mesh.py, build_rig.py).
+The skeleton and the clips come from the Mixamo "Pro Melee Axe Pack" (Adobe, https://www.mixamo.com): free to use inside a game,
+the animation files themselves may not be passed on.

@@ -1,0 +1,6 @@
+bdc 1
+images 4
+image "Source/Game/Assets/Meshes/Deer/images/Deer_stag_color.png" 0
+image "Source/Game/Assets/Meshes/Deer/images/Deer_stag_roughness.png_metalrough.png" 2
+image "Source/Game/Assets/Meshes/Deer/images/Deer_stag_Normal.png" 1
+image "Source/Game/Assets/Meshes/Deer/images/Deer_stag_spec.png_specular.png" 0

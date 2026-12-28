@@ -1,0 +1,343 @@
+{
+ "asset": {
+  "generator": "Scripts/garments/backpack_build.py",
+  "version": "2.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "name": "Scene",
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "name": "Backpack",
+   "mesh": 0
+  }
+ ],
+ "materials": [
+  {
+   "name": "Backpack_Leather",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 1
+    },
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 1.0
+   },
+   "normalTexture": {
+    "index": 2
+   },
+   "occlusionTexture": {
+    "index": 1
+   }
+  },
+  {
+   "name": "Backpack_Trim",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicRoughnessTexture": {
+     "index": 1
+    },
+    "baseColorFactor": [
+     0.55,
+     0.48,
+     0.42,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 1.0
+   },
+   "normalTexture": {
+    "index": 2
+   },
+   "occlusionTexture": {
+    "index": 1
+   }
+  },
+  {
+   "name": "Backpack_Metal",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.62,
+     0.6,
+     0.56,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 0.38
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Backpack",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 4,
+      "NORMAL": 5,
+      "TEXCOORD_0": 6
+     },
+     "indices": 7,
+     "material": 1
+    },
+    {
+     "attributes": {
+      "POSITION": 8,
+      "NORMAL": 9,
+      "TEXCOORD_0": 10
+     },
+     "indices": 11,
+     "material": 2
+    }
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  },
+  {
+   "sampler": 0,
+   "source": 1
+  },
+  {
+   "sampler": 0,
+   "source": 2
+  }
+ ],
+ "images": [
+  {
+   "mimeType": "image/jpeg",
+   "name": "Backpack_Leather_Albedo",
+   "uri": "Backpack_Leather_Albedo.jpg"
+  },
+  {
+   "mimeType": "image/jpeg",
+   "name": "Backpack_Leather_MR",
+   "uri": "Backpack_Leather_MR.jpg"
+  },
+  {
+   "mimeType": "image/jpeg",
+   "name": "Backpack_Leather_Normal",
+   "uri": "Backpack_Leather_Normal.jpg"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9729,
+   "minFilter": 9987,
+   "wrapS": 10497,
+   "wrapT": 10497
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 1185,
+   "type": "VEC3",
+   "min": [
+    -0.2750000059604645,
+    0.9100000262260437,
+    -0.10341866314411163
+   ],
+   "max": [
+    0.2750000059604645,
+    1.5399999618530273,
+    0.16499999165534973
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 1185,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 1185,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 5232,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 1384,
+   "type": "VEC3",
+   "min": [
+    -0.1850000023841858,
+    0.8999999761581421,
+    -0.4740000069141388
+   ],
+   "max": [
+    0.1850000023841858,
+    1.6167610883712769,
+    0.16999998688697815
+   ]
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 1384,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 1384,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5123,
+   "count": 5004,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 672,
+   "type": "VEC3",
+   "min": [
+    -0.14088056981563568,
+    0.9711194038391113,
+    -0.4819999933242798
+   ],
+   "max": [
+    0.14088056981563568,
+    1.4458805322647095,
+    0.17599999904632568
+   ]
+  },
+  {
+   "bufferView": 9,
+   "componentType": 5126,
+   "count": 672,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 10,
+   "componentType": 5126,
+   "count": 672,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 11,
+   "componentType": 5123,
+   "count": 2268,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 14220,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 14220,
+   "byteLength": 14220,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 28440,
+   "byteLength": 9480,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 37920,
+   "byteLength": 10464,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 48384,
+   "byteLength": 16608,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 64992,
+   "byteLength": 16608,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 81600,
+   "byteLength": 11072,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 92672,
+   "byteLength": 10008,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 102680,
+   "byteLength": 8064,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 110744,
+   "byteLength": 8064,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 118808,
+   "byteLength": 5376,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 124184,
+   "byteLength": 4536,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "byteLength": 128720,
+   "uri": "Backpack_Item.bin"
+  }
+ ]
+}

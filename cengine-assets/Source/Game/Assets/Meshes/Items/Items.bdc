@@ -1,0 +1,11 @@
+bdc 1
+images 9
+image "Source/Game/Assets/Meshes/Items/Items0_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Items/Items0_Normal.jpg" 1
+image "Source/Game/Assets/Meshes/Items/Items0_MR.jpg" 2
+image "Source/Game/Assets/Meshes/Items/Items1_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Items/Items1_Normal.jpg" 1
+image "Source/Game/Assets/Meshes/Items/Items1_MR.jpg" 2
+image "Source/Game/Assets/Meshes/Items/Items2_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Items/Items2_Normal.jpg" 1
+image "Source/Game/Assets/Meshes/Items/Items2_MR.jpg" 2

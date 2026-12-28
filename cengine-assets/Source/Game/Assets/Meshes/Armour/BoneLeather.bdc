@@ -1,0 +1,8 @@
+bdc 1
+images 6
+image "Source/Game/Assets/Meshes/Armour/BoneLeather_Upper_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Armour/BoneLeather_Upper_MR.jpg" 2
+image "Source/Game/Assets/Meshes/Armour/BoneLeather_Upper_Normal.jpg" 1
+image "Source/Game/Assets/Meshes/Armour/BoneLeather_Lower_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Armour/BoneLeather_Lower_MR.jpg" 2
+image "Source/Game/Assets/Meshes/Armour/BoneLeather_Lower_Normal.jpg" 1

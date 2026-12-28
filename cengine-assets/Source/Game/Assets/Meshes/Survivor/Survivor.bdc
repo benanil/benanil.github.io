@@ -1,0 +1,23 @@
+bdc 1
+images 21
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Head_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Head_MR.jpg" 2
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Head_Normal.jpg" 1
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Body_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Body_MR.jpg" 2
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Body_Normal.jpg" 1
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Arm_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Arm_MR.jpg" 2
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Arm_Normal.jpg" 1
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Leg_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Leg_MR.jpg" 2
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Leg_Normal.jpg" 1
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Sclera_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Iris_Albedo.png" 0
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Teeth_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Lash_Albedo.png" 0
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Brow_Albedo.png" 0
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Boxers_Albedo.jpg" 0
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Boxers_Normal.jpg" 1
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Hair_Albedo.png" 0
+image "Source/Game/Assets/Meshes/Survivor/Survivor_Hair_Normal.jpg" 1
